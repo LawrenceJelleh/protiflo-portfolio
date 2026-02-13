@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my portfolio website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    
+</head>
+<body>
+<div id="header">
+    <div class="container">
+        <nav>
+            <img src="images/Law.logo.png" class="logo">
+            <ul id="sidemenu">
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#testimony">Testimony</a></li>
+                 <i class="fa-solid fa-circle-xmark" onclick="closemenu()"></i>
+            </ul>
+            <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+           </nav>
+        <div class="header-text">
+            <h1>Welcome to My <span>Portfolio</span></h1>
+            <p>I am <span></span>Lawrence C C Jelleh from Liberia, <br>where I showcase my projects and skills.</p>
+        </div>
+    </div>
+</div>
+<!-- About Section -->
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="images/law.png" alt="About Image">
+            </div>
+
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1>
+                <p>I am a passionate Software Engineer specializing in Web Development and Data Science.<br>
+                 I design and develop responsive web applications, write clean and efficient code, and 
+                 analyze data to extract meaningful insights.<br>
+                 My interests include creating scalable systems, improving user experience, and
+                applying data-driven solutions to business and social challenges.<br> 
+                I am constantly learning new technologies and best practices to
+                 grow as a developer and problem solver.</p>
+
+                 <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('skills', event)">Skills</p>
+                    <p class="tab-links" onclick="opentab('experience', event)">Experience</p>
+                    <p class="tab-links" onclick="opentab('education', event)">Education</p>
+                 </div>
+                 <div class="tab-contents active-tab" id="skills">
+                    <ul>
+                        <li><span>Command Prompt</span><br>Operating System /OS</li>
+                        <li><span>2D, 3D Animation</span><br>Graphic Design/Art software</li>
+                        <li><span>Website, Web Page</span><br> Web app Development</li>
+                        <li><span>App Development</span><br>Building Android/iOS apps</li>
+                        <li><span>Data Analysis and Visualization</span><br>Data Science</li>
+                    </ul>
+                 </div>
+                 <div class="tab-contents" id="experience">
+                    <ul>
+                        <li><span>Command Prompt</span><br>Operating System/OS</li>
+                        <li><span>2D, 3D Animation</span><br>Graphic Design/Art software</li>
+                        <li><span>Website, Web Page</span><br> Web app Development</li>
+                        <li><span>App Development</span><br>Building Android/iOS apps</li>
+                        <li><span>Data Analysis and Visualization</span><br>Data Science</li>
+                    </ul>
+                 </div>
+                 <div class="tab-contents" id="education">
+                    <ul>
+                        <li><span>Command Prompt</span><br>Operating System/OS</li>
+                        <li><span>2D, 3D Animation</span><br>Graphic Design/Art software</li>
+                        <li><span>Website, Web Page</span><br> Web app Development</li>
+                        <li><span>App Development</span><br>Building Android/iOS apps</li>
+                        <li><span>Data Analysis and Visualization</span><br>Data Science</li>
+                    </ul>
+                 </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!---------Services----------->
+<div id="services">
+    <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="Services-list">
+            <div>
+               <i class="fa-solid fa-folder"></i>
+                <h2>Operating System</h2>
+                <p>System Maintenance, Troubleshooting & Support, Documentation, Hardware & Software Integration
+                    <br>Backup & Recovery, Security Management, User Training & Support.</p>
+                <a href="#">Learn More</a>
+           </div>
+            <div>
+                <i class="fa-solid fa-code"></i>
+                <h2>UI/UX Designer</h2>
+                <p>A UI/UX Designer is responsible for creating user-friendly, visually appealing, and efficient digital experiences for websites,
+                 <br>mobile apps, and software products. The role focuses on both User Interface (UI) 
+                 <br>design and User Experience (UX) research and usability.</p>
+                <a href="#">Learn More</a>
+           </div>
+            <div>
+                <i class="fa-solid fa-camera"></i>
+                <h2>Graphic Design</h2>
+                <p>Design Creation, Branding & Identity, Print & Digital Media, Illustration & Iconography,
+                    <br>Software Usage, Layout & Typography, Quality Control</p>
+                <a href="#">Learn More</a>
+           </div>
+            <div>
+                <i class="fa-brands fa-webflow"></i>
+                <h2>Web Development</h2>
+                <p>A Web Developer designs, builds, and maintains websites and
+                <br>web applications to ensure they are functional, fast, secure, and user-friendly. 
+                The role involves both front-end (client side)
+                <br>and back-end (server side) development.</p>
+                <a href="#">Learn More</a>
+           </div>
+           <div>
+            <i class="fa-solid fa-database"></i>
+                <h2>Data Scientist</h2>
+                <p>A Data Scientist collects, analyzes, and interprets large amounts of data to help organizations make better decisions. 
+                <br>The role combines statistics, programming, 
+                <br>and domain knowledge to discover patterns, predict trends, and solve business problems.</p>
+                <a href="#">Learn More</a>
+           </div>
+        </div>
+    </div>
+</div>
+      <!--- Portfolio Section --->
+<div id="portfolio">
+    <div class="container">
+        <h1 class="sub-title">My Work</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="images/my work1.jpg">
+                <div class="layer">
+                <h3>Social Media App</h3>
+                <p>A social media app is a digital platform that allows users to create, 
+                   share, and interact with content and connect with others online.
+                </p>
+                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+            </div>
+            <div class="work">
+                <img src="images/my work2.jpg">
+                 <div class="layer">
+                <h3>Music App</h3>
+                <p>A Music app is a digital platform that allows users to create, 
+                   share, and interact with content and connect with others online.
+                </p>
+                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+            </div>
+            <div class="work">
+                <img src="images/my work3.jpg">
+                 <div class="layer">
+                <h3>online Shopping App</h3>
+                <p>A online shopping app is a digital platform that allows users to create, 
+                   share, and interact with content and connect with others online.
+                </p>
+                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+            </div>
+       </div>
+       <a href="#" class="btn">See More</a>
+   </div>
+</div>
+<!-----------Contact----------->
+    <div id="contact">
+      <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="fa-solid fa-envelope"></i>jellehlawrence86@gmail.com</p>
+                <p><i class="fa-solid fa-phone"></i>+231770018527 / +917050867193</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.twitter.com"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="https://www.linkedin.com"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://www.instagram.com"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.youtube.com"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://whatapps.com"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="https://www.github.com"><i class="fa-brands fa-github"></i></a>
+                 </div>  
+                 <!--CV with Change at anytime-->
+                 <a href="images/DV 2026 Plain Language Instructions and FAQs.pdf" download class="btn btn2">Download CV</a>
+            </div>
+            <div class="contact-right">
+                <form name="submit-to-google-sheet">
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="Email" placeholder="Your Email" required>
+                    <textarea name="Message" row="6" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+                <span id="protfolio_message"></span>
+            </div>
+       </div>
+   </div>
+   <!---------Testimony--------->
+    <div id="testimony">
+     <div class="container">
+          <h1 class="sub-title">What Clients Say</h1>
+          <div class="testimony-list">
+                <div class="testimony">
+                    <img src="images/Dr.Teotie.png">
+                    <h2>Dr. Shashiraj Teotie</h2>
+                    <h3>Head of Department Application(BCA)</h3>
+                 <p>Lawrence CC Jelleh is an exceptional software engineer who consistently delivers high-quality work on time. 
+                    <br>His problem-solving skills and attention to detail are truly impressive. 
+                    <br>Working with Lawrence was a pleasure, he communicated clearly, understood our requirements, 
+                   <br>and provided innovative solutions that exceeded our expectations.</p>
+            </div>
+               <div class="testimony">
+                    <img src="images/Dr.Naveen.png">
+                    <h2>Dr. Naveen Chandra</h2>
+                    <h3>Cordinatorof Department Application(BCA)</h3>
+                 <p>My Teaching Lawrence CC Jelleh was good experience because he is a dedicated and hardworking student 
+                    who approaches learning with seriousness and passion.
+                    <br>Your curiosity and willingness to ask questions made teaching you both easy and rewarding.
+                    <br>You quickly grasp new concepts, apply them practically, and consistently strive to improve your skills. 
+                    <br>Teaching you has been a pleasure, and it is clear that your commitment and discipline will lead you to great success in your software engineering journey.</p>
+               </div>
+            </div>
+        </div>
+     </div>
+   <!-----------copyright----------->
+   <div class="copyright">
+    <p>copyright &copy; 2025 - Lawrence C C Jelleh.<i class="fa-solid fa-heart"></i> All Rights Reserved.</p>
+   </div>
+</div>
+<script src="script.js"></script>
+<script src="script2.js"></script>
+<script src="protfolio_message.js"></script>
+</body>
+</html>
+
+
+
